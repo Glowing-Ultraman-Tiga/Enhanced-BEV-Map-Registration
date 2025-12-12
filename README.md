@@ -1,12 +1,19 @@
 
 
 ## Prerequisites
+
 Python ≥ 3.8
+
 PyTorch 1.10 – 2.1
+
 NumPy
+
 OpenCV
+
 PyTorch3D (for geometric losses)
+
 Shapely / Lanelet2 (for vector HD map processing)
+
 This implementation has been tested on Ubuntu 20.04, PyTorch 1.10, and NVIDIA RTX 3090.
 
 Train Your Own Model
